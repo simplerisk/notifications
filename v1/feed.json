@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "updated": "2026-06-03",
+    "items": [
+        {
+            "guid": "simplerisk-2026-06-welcome",
+            "title": "Welcome to SimpleRisk Notifications",
+            "body": "<p>You are now receiving in-app notifications from SimpleRisk. We will use this channel sparingly to let you know about new releases, important security updates, and major new capabilities.</p><p>Notifications about activity in your own instance &mdash; like workflow actions &mdash; will also appear here. You can review, archive, or delete any notification from the bell icon in the top navigation.</p>",
+            "link": "https://support.simplerisk.com/kb",
+            "audience_type": "all_user",
+            "expires_at": null
+        }
+    ]
+}
